@@ -22,7 +22,7 @@ Soundify, a music playing app, is a website for users to listen to their favorit
 - Logged in users can add songs to their library and playlists
 
 # 5) Search
-- All users can search for songs, albums, or artists
+- All users can search for songs, albums, and artists
 - All users can view album and artist pages
 
 # 6) Bonus - Sharing Playlists
