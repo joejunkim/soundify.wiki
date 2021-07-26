@@ -9,7 +9,7 @@
 
 ## Sessions
 - `GET /api/auth/`
-- Returns the information for the logged in user
+-- Returns the information for the logged in user
 `POST /api/auth/signup`
 - Signs a new user up
 `POST /api/auth/login`
