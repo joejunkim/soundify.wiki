@@ -8,7 +8,7 @@
 - Returns information for one user
 
 ## Sessions
-`GET /api/auth/`
+- `GET /api/auth/`
 - Returns the information for the logged in user
 `POST /api/auth/signup`
 - Signs a new user up
