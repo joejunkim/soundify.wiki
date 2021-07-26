@@ -1,1 +1,1 @@
-Welcome to the SpotiVibes wiki!
+Welcome to the Soundify wiki!
