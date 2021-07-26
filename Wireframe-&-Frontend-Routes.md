@@ -6,12 +6,17 @@
 
 # Library Page
 #### `GET /library/`
-
-- ## Library-Tracklist Page
+- Library-Tracklist Page
 #### `GET /library/tracks`
-
-- ## Library-Playlist Page
+- Library-Playlist Page
 #### `GET /library/playlists`
 
+# Playlist Page
+#### `GET /playlists/:id`
 
+# Artist Page
+#### `GET /artists/:id`
+
+# Album Page
+#### `GET /albums/:id`
 
