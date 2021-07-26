@@ -18,14 +18,12 @@
 - Logs out a user
 
 ## Libraries
-#### `GET /api/library/playlists`
-- Returns information for the logged in user's playlists
-#### `GET /api/library/tracks`
-- Returns information for the logged in user's liked songs
+#### `GET /api/library/:id`
+- Returns information for one library
 
 ## Playlists
 #### `GET /api/playlists/:id`
-- Returns information for the one playlist
+- Returns information for one playlist
 
 #### `POST /api/playlists/`
 - Creates a new playlist
@@ -37,9 +35,19 @@
 - Deletes a playlist
 
 ## Artists
+#### `GET /api/artists/`
+- Returns information for all artists
+
 #### `GET /api/artists/:id`
-- Returns information for the one artist
+- Returns information for one artist
 
 ## Albums
+#### `GET /api/albums/`
+- Returns information for all albums
+
 #### `GET /api/albums/:id`
-- Returns information for the one album
+- Returns information for one album
+
+## Songs
+#### `GET /api/songs/`
+- Returns information for all songs
