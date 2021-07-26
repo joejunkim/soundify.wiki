@@ -5,5 +5,13 @@
 #### `GET /search`
 
 # Library Page
-#### `GET /library/:id`
+#### `GET /library/`
+
+- Library-Tracklist Page
+#### `GET /library/tracks`
+
+- Library-Playlist Page
+#### `GET /library/playlists`
+
+
 
