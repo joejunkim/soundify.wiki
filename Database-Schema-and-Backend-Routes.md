@@ -7,7 +7,7 @@
 `GET /api/users/:id`
 - Returns information for one user
 
-Sessions
+## Sessions
 `GET /api/auth/`
 - Returns the information for the logged in user
 `POST /api/auth/signup`
