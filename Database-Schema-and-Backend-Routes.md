@@ -8,11 +8,11 @@
 - Returns information for one user
 
 ## Sessions
-`GET /api/auth/`
+### `GET /api/auth/`
  Returns the information for the logged in user
-`POST /api/auth/signup`
+### `POST /api/auth/signup`
 - Signs a new user up
-`POST /api/auth/login`
+### `POST /api/auth/login`
 - Logs in a user
-`DELETE /api/auth/`
+### `DELETE /api/auth/`
 - Logs out a user
