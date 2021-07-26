@@ -2,8 +2,8 @@
 
 # Backend Routes
 ## Users
-`GET /api/users/`  return
-- Returns information for all users
+`GET /api/users/`
+- Returns information for all users<br>
 `GET /api/users/:id`
 - Returns information for one user
 
