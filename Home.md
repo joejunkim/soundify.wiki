@@ -1,1 +1,1 @@
-Welcome to the --capstone-- wiki!
+Welcome to the SpotiVibes wiki!
