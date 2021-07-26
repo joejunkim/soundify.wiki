@@ -7,10 +7,10 @@
 # Library Page
 #### `GET /library/`
 
-- Library-Tracklist Page
+- ## Library-Tracklist Page
 #### `GET /library/tracks`
 
-- Library-Playlist Page
+- ## Library-Playlist Page
 #### `GET /library/playlists`
 
 
