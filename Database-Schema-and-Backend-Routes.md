@@ -1,5 +1,5 @@
 # Database Schema
-![](file:///C:/Users/joeki/OneDrive/Pictures/soundify%20db.JPG)
+[file:///C:/Users/joeki/OneDrive/Pictures/soundify%20db.JPG]![](file:///C:/Users/joeki/OneDrive/Pictures/soundify%20db.JPG)(file:///C:/Users/joeki/OneDrive/Pictures/soundify%20db.JPG)
 
 # Backend Routes
 ## Users
