@@ -1,4 +1,5 @@
 # Database Schema
+![](https://dbdiagram.io/d/60ff199928da596eb54e31ac)
 
 # Backend Routes
 ## Users
