@@ -26,9 +26,9 @@
 |--------------|------------|---------------------------|
 | id           | integer    | not null, primary key     |
 | title        | string     | not null                  |
-| artistId     | integer    | not null, foreign key     |
 | imgUrl       | string     | not null                  |
 | genre        | string     | not null                  |
+| artistId     | integer    | not null, foreign key     |
 
 ## `songs`
 
