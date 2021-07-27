@@ -1,5 +1,15 @@
 # Database Schema
 
+## `users`
+
+| column name  | data type  | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | not null, primary key     |
+| userName     | string     | not null, unique          |
+| email        | string     | not null, unique          |
+| imgUrl       | string     | not null                  |
+| hashPassword | string     | not null                  |
+
 # Backend Routes
 ## Users
 #### `GET /api/users/`
