@@ -1,14 +1,5 @@
 # Database Schema
-
-## `users`
-
-| column name  | data type  | details                   |
-|--------------|------------|---------------------------|
-| id           | integer    | not null, primary key     |
-| userName     | string     | not null, unique          |
-| email        | string     | not null, unique          |
-| imgUrl       | string     | not null                  |
-| hashPassword | string     | not null                  |
+https://dbdiagram.io/d/60ff199928da596eb54e31ac
 
 # Backend Routes
 ## Users
