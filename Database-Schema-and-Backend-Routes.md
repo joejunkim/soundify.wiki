@@ -1,5 +1,5 @@
 # Database Schema
-![](https://dbdiagram.io/d/60ff199928da596eb54e31ac)
+![](file:///C:/Users/joeki/OneDrive/Pictures/soundify%20db.JPG)
 
 # Backend Routes
 ## Users
