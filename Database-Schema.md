@@ -84,7 +84,7 @@
 | albumId      | integer    | not null, foreign key     |
 | libraryId    | integer    | not null, foreign key     |
 
-## `librariesToPlaylists`
+## `playlistsToLibraries`
 
 | column name  | data type  | details                   |
 |--------------|------------|---------------------------|
