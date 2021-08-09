@@ -1,4 +1,3 @@
-# Backend Routes
 ## Users
 #### `POST /api/users/`
 - Signs a new user up
