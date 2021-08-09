@@ -1,27 +1,25 @@
 # Backend Routes
 ## Users
-#### `GET /api/users/`
-- Returns information for all users
-#### `GET /api/users/:id`
-- Returns information for one user
+#### `POST /api/users/`
+- Signs a new user up
 
 ## Sessions
 #### `GET /api/auth/`
-- Returns the information for the logged in user
-#### `POST /api/auth/signup`
-- Signs a new user up
-#### `POST /api/auth/login`
-- Logs in a user
+- Restore session user
+#### `POST /api/auth/`
+- Log in existing user
 #### `DELETE /api/auth/`
-- Logs out a user
+- Log out session user
 
 ## Libraries
-#### `GET /api/library/:id`
-- Returns information for one library
+#### `GET /api/libraries/`
+- Returns information for all libraries
+#### `POST /api/libraries/`
+- Creates a new library when new user signs in
 
 ## Playlists
-#### `GET /api/playlists/:id`
-- Returns information for one playlist
+#### `GET /api/playlists/`
+- Returns information for all playlists
 
 #### `POST /api/playlists/`
 - Creates a new playlist
@@ -36,16 +34,42 @@
 #### `GET /api/artists/`
 - Returns information for all artists
 
-#### `GET /api/artists/:id`
-- Returns information for one artist
-
 ## Albums
 #### `GET /api/albums/`
 - Returns information for all albums
 
-#### `GET /api/albums/:id`
-- Returns information for one album
-
 ## Songs
 #### `GET /api/songs/`
 - Returns information for all songs
+
+## Songs To Libraries
+#### `GET /api/songstolibraries/`
+- Returns information for all songs already in a library
+#### `POST /api/songstolibraries/`
+- Adds a song to a single library
+#### `DELETE /api/songstolibraries/`
+- Deletes a song from a single library
+
+## Songs To Playlists
+#### `GET /api/songstoplaylists/`
+- Returns information for all songs already in a playlist
+#### `POST /api/songstoplaylists/`
+- Adds a song to a single playlist
+#### `DELETE /api/songstoplaylists/`
+- Deletes a song from a single playlist
+
+## Artists To Libraries
+#### `GET /api/artiststolibraries/`
+- Returns information for all artists already in a library
+#### `POST /api/artiststolibraries/`
+- Adds an artist to a single library
+#### `DELETE /api/artiststolibraries/`
+- Deletes an artist from a single library
+
+## Albums To Libraries
+#### `GET /api/albumstolibraries/`
+- Returns information for all albums already in a library
+#### `POST /api/albumstolibraries/`
+- Adds an album to a single library
+#### `DELETE /api/albumstolibraries/`
+- Deletes an album from a single library
