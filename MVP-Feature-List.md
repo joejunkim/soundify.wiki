@@ -3,12 +3,12 @@ Soundify, a music playing app, is a website for users to listen to their favorit
 # 1) New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site.
-- Users can't use certain features without logging in (listening to songs, creating playlists, adding songs to library or playlists).
-- Logged in users are directed to their library page which displays all their songs and playlists.
-- Logged out users are directed to a page displaying popular artists and albums
+- All users can search and listen to songs while navigating the site
+- Logged out users cannot user certain features (creating playlists, adding songs to library or playlists).
+- Logged in users have full access to features
 
 # 2) Libraries
-- Logged in users can have access to a library, which hosts their song and playlist collection
+- Logged in users can have access to a library, which hosts their song, artist, album, and playlist collection
 - Logged in users can edit their library
 - Logged in users can edit and delete their playlists
 
@@ -18,7 +18,6 @@ Soundify, a music playing app, is a website for users to listen to their favorit
 - Logged in users can add and edit a playlist image
 
 # 4) Songs
-- Logged in users can listen to music while navigating the site
 - Logged in users can add songs to their library and playlists
 
 # 5) Search
